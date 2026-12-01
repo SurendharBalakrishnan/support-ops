@@ -1,0 +1,28 @@
+# env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+*.egg-info/
+
+# AI-specific
+data/
+logs/
+models/
+*.ckpt
+*.safetensors
+*.gguf
+faiss_index/
+chroma_db/
+mlruns/
+.ipynb_checkpoints/
